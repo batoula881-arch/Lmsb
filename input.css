@@ -1,0 +1,23 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+
+body {
+    font-family: cairo;
+}
+    h1 ,h2 ,h3 {
+        font-family: Almarai;   
+    }
+.btn {
+    background-color: brown;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    transition:0.3s ;
+}
+.btn:hover {
+    filter: brightness(90%);
+
+}
